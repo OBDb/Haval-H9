@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Haval_H9"
+
+generations:
+  - name: "First Generation"
+    start_year: 2015
+    end_year: 2024
+    description: "A body-on-frame SUV with a 2.0 turbo petrol engine and, in some markets, a 2.0 diesel."
+  - name: "Second Generation"
+    start_year: 2025
+    end_year: 2026
+    description: "A body-on-frame SUV with 2.0 turbo petrol and 2.4 turbo diesel engines."
